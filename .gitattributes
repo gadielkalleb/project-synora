@@ -1,0 +1,7 @@
+# Detect text files and normalize line endings in Git.
+* text=auto
+
+# Keep documentation and vector artwork as LF-normalized, diffable text.
+*.md text eol=lf
+*.svg text eol=lf
+.gitattributes text eol=lf
